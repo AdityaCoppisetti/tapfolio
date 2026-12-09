@@ -8,12 +8,7 @@
 
 <img width="787" height="698" alt="Screenshot From 2026-08-10 12-41-30" src="https://github.com/user-attachments/assets/1591cadf-a456-4779-b7c4-6436278434ce" />
 
-## here is how the pcb looks like -
 
-<img width="585" height="498" alt="image" src="https://github.com/user-attachments/assets/2ac28925-283d-40db-9242-f28b612e9ab7" />
-
-
-<img width="646" height="600" alt="image" src="https://github.com/user-attachments/assets/edaaef9e-0b70-4085-bb2c-0f273c337079" />
 
 
 
@@ -61,6 +56,15 @@ Since the battery voltage varies during operation, a dedicated ME6211 low-dropou
 The design intentionally prioritizes simplicity and portability, using a minimal power architecture that keeps component count low while providing sufficient runtime for everyday use. 
 
 however i wanted to use the tp4056 , i couldnt find the symbol in the kicad library , now i could just download it from somewhere but whats the fun in that so i decided to make my own , you can find the documentation for that in the journal.md
+
+
+## here is how the pcb looks like -
+
+<img width="585" height="498" alt="image" src="https://github.com/user-attachments/assets/2ac28925-283d-40db-9242-f28b612e9ab7" />
+
+
+<img width="646" height="600" alt="image" src="https://github.com/user-attachments/assets/edaaef9e-0b70-4085-bb2c-0f273c337079" />
+
 
 
  here how the lithium battery charging module i made!
